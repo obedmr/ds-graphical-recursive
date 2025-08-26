@@ -22,12 +22,12 @@ From the _Essential Algorithms: A Practical Approach to Computer Algorithms_ boo
     (2,1)(3,3)
     ```
 - There's a 1024x1024 canvas, make sure that your generated points are inside that limited space. 
-- The progressor will provide the mechanism to visualize your data, just make sure you generate the proper `lines.txt` file
+- The professor will provide the mechanism to visualize your data, just make sure you generate the proper `lines.txt` file
 
 
 
 
-# How to compile & run you program
+# How to compile & run your program
 
 - _You must document compilation and execution here_
 - _Don't forget to document which algorithm you're implementing_
